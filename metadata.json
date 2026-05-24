@@ -1,0 +1,6 @@
+{
+  "name": "PDF-Toolbox",
+  "description": "PDF-Dateien öffnen, anzeigen, mehrere PDFs zusammenfügen (Merge) oder Seiten aus einer PDF heraustrennen (Split) und teilen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
